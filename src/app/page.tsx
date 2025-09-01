@@ -87,7 +87,7 @@ export default function Home() {
             width={16}
             height={16}
           />
-          Go to nextjs.org →
+          pienso que este es el menu
         </a>
       </footer>
     </div>
